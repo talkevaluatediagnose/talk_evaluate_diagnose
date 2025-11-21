@@ -1,0 +1,13 @@
+.idea
+**pycache__
+*.pyc
+.vscode
+env/
+venv/
+
+**/sanitized_logs_v1/**
+**/sanitized_logs_v1.zip
+**/agent_improvement_logs/**
+**/sanitized_agent_improvement_logs_v1.zip
+
+**/final_error_summary.csv
