@@ -1,4 +1,4 @@
-# paper_rebuttal
+# Reproducibility Repository for the paper: "Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis"
 
 ## Python Version Requirements
 Tested on Python 3.13.3
@@ -107,7 +107,7 @@ To recreate the plot from section 5, figure 3, of [our paper](https://openreview
     ```
 
 2. Option 1 (for if you have skipped the "Error Analysis" section above):
-   Download our error analysis results by running the following command:
+   To reproduce the results as shown in the figure 3 and 4 of our paper, download our error analysis results by running the following command:
    ```bash
    python src/utils/download_sample.py
    ```
